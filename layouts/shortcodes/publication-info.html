@@ -1,0 +1,20 @@
+{{- $publication := .Page.Params -}}
+<ul>
+  <li>種別: {{ $publication.paper_type | default $publication.pub_type }}</li>
+  <li>イベント名: {{ $publication.event_name }}</li>
+  <li>会場: {{ $publication.venue }}</li>
+  <li>開催期間: {{ $publication.event_date | time.Format "2006年1月2日" }}〜{{ $publication.event_end_date | time.Format "2006年1月2日" }}</li>
+  {{- with $publication.presentation_date }}
+  <li>発表日: {{ . | time.Format "2006年1月2日" }}</li>
+  {{- end }}
+  {{- with $publication.presentation_session }}
+  <li>発表セッション: {{ . }}</li>
+  {{- end }}
+  {{- with $publication.authors }}
+  <li>著者: {{ delimit . ", " }}</li>
+  {{- end }}
+  {{- with $publication.my_role }}
+  <li>役割: {{ if eq . "first_author" }}筆頭著者{{ else }}{{ . }}{{ end }}</li>
+  {{- end }}
+  <li><a href="{{ $publication.event_url }}">公式ページ</a></li>
+</ul>
