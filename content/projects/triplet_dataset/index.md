@@ -1,7 +1,8 @@
 ﻿+++
 date = '2026-02-10T00:42:50+09:00'
 draft = false
-title = '莊司研究室オープンソースデータセット'
+title = '莊司研究室のデータセット公開基盤の構築'
+summary = '研究室のデータセットを探せる公開一覧「Shoji Lab Open Dataset」を立ち上げ、公開手順を整備しました。'
 [cover]
 image = "OSS.png"
 relative = true
@@ -74,3 +75,8 @@ GitHub上に「Shoji Lab Open Dataset」を立ち上げ，研究室で公開さ�
 - 研究室における**再現可能研究の基盤を構築**
 - データセット公開の**標準プロセスを確立**
 - 学術コミュニティへの貢献および共同研究の促進に寄与
+
+## 関連リンク
+
+- [Shoji Lab Open Dataset（公開データセット一覧）](https://github.com/shoji-lab/Shoji-Lab-Open-Dataset)
+- [LoRA Triplet Dataset（公開事例）](https://github.com/shoji-lab/LoRA_triplet_dataset_Kanada)
