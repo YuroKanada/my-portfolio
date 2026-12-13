@@ -1,6 +1,6 @@
 +++
 date = 2026-12-10
-title = "NTCIR-19 口頭発表賞（Oral Presentation Award）"
+title = "NTCIR-19 Best Oral Presentation Award"
 draft = false
 award_label = "学会表彰"
 +++

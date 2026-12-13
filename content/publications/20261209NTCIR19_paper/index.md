@@ -2,6 +2,7 @@
 date = 2026-12-09
 title = "The 19th NTCIR Conference（NTCIR-19）"
 draft = false
+summary = "NTCIR-19のModelRetrievalタスクで、生成画像とモデルの内部重みを照合し、画像の画風に使われたLoRAを検索する研究を発表しました。"
 
 categories = ["publications"]
 tags = ["LoRA", "Model Retrieval", "Weight-Space Representation", "Multimodal Retrieval"]
@@ -24,9 +25,8 @@ paper_url = "https://doi.org/10.20736/0002002554"
 paper_pdf = "https://research.nii.ac.jp/ntcir/workshop/OnlineProceedings19/pdf/ntcir/03-NTCIR19-MODELRETRIEVAL-KanadaY.pdf"
 +++
 
-NTCIR-19のModelRetrievalタスクで、生成画像とモデルの内部重みを照合し、画像の画風に使われたLoRAを検索する研究を発表しました。
+<iframe id="ntcir19-slides" class="speakerdeck-iframe" frameborder="0" src="https://speakerdeck.com/player/55df5fb7bc4d420c97bdaf692eea68b2" title="2026_12_09_NTCIR19.pdf" allowfullscreen="true" allow="web-share" style="border: 0px; background: padding-box padding-box rgba(0, 0, 0, 0.1); margin: 0px; padding: 0px; border-radius: 6px; box-shadow: rgba(0, 0, 0, 0.2) 0px 5px 40px; width: 100%; height: auto; aspect-ratio: 560 / 315;" data-ratio="1.7777777777777777"></iframe>
 
-<iframe class="speakerdeck-iframe" frameborder="0" src="https://speakerdeck.com/player/55df5fb7bc4d420c97bdaf692eea68b2" title="2026_12_09_NTCIR19.pdf" allowfullscreen="true" allow="web-share" style="border: 0px; background: padding-box padding-box rgba(0, 0, 0, 0.1); margin: 0px; padding: 0px; border-radius: 6px; box-shadow: rgba(0, 0, 0, 0.2) 0px 5px 40px; width: 100%; height: auto; aspect-ratio: 560 / 315;" data-ratio="1.7777777777777777"></iframe>
 ## 概要
 
 **{{< param topic >}}**
@@ -35,11 +35,23 @@ NTCIR-19のModelRetrievalタスクで、生成画像とモデルの内部重み�
 
 画像とLoRAの全体をそれぞれ一つの埋め込みにまとめて比較する **DualAlign** と、画像のパッチとLoRAの重みトークンの対応を捉える **JointMatch** を比較しました。複数の画像エンコーダでJointMatchの検索性能がDualAlignを上回り、NTCIR-19の公式テストセットでも同様の傾向が見られました。
 
-## 発表・掲載情報
+## 発表・投稿情報
 
 {{< publication-info >}}
 
-- 掲載先は *Proceedings of the 19th NTCIR Conference on Evaluation of Information Access Technologies*, pp. 523–530（2026年）です。
+*Proceedings of the 19th NTCIR Conference on Evaluation of Information Access Technologies* の523–530ページに掲載されました（2026年）。
+
+## 成果物
+
 - [論文PDF]({{< param paper_pdf >}})
 - [DOI（10.20736/0002002554）]({{< param paper_url >}})
-- [NTCIR-19 口頭発表賞の受賞記事]({{< relref "/awards/20261210_NTCIR19_oral_presentation_award" >}})
+- [発表資料（ページ上部のスライド）](#ntcir19-slides)
+
+## 関連リンク
+
+- [NTCIR-19 公式プログラム](https://research.nii.ac.jp/ntcir/ntcir-19/program.html)
+- [静岡大学情報学部のニュース](https://www.inf.shizuoka.ac.jp/news/6069/)
+
+## 受賞
+
+本発表は、[NTCIR-19 口頭発表賞]({{< relref "/awards/20261210_NTCIR19_oral_presentation_award" >}})を受賞しました。
