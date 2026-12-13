@@ -1,6 +1,6 @@
 +++
 date = 2026-08-06
-title = "MIRU2026 インタラクティブ発表賞（共著）"
+title = "MIRU2026 インタラクティブ発表賞"
 draft = false
 award_label = "学会表彰"
 +++

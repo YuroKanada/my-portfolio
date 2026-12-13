@@ -27,6 +27,7 @@ paper_pdf = "https://research.nii.ac.jp/ntcir/workshop/OnlineProceedings19/pdf/n
 NTCIR-19のModelRetrievalタスクで、生成画像とモデルの内部重みを照合し、画像の画風に使われたLoRAを検索する研究を発表しました。
 
 <iframe class="speakerdeck-iframe" frameborder="0" src="https://speakerdeck.com/player/55df5fb7bc4d420c97bdaf692eea68b2" title="2026_12_09_NTCIR19.pdf" allowfullscreen="true" allow="web-share" style="border: 0px; background: padding-box padding-box rgba(0, 0, 0, 0.1); margin: 0px; padding: 0px; border-radius: 6px; box-shadow: rgba(0, 0, 0, 0.2) 0px 5px 40px; width: 100%; height: auto; aspect-ratio: 560 / 315;" data-ratio="1.7777777777777777"></iframe>
+
 ## 概要
 
 **{{< param topic >}}**
