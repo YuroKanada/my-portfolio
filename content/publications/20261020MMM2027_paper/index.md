@@ -26,7 +26,7 @@ my_role = "first_author"
 topic = "Training Image Attribution for LoRA"
 
 # 成果物リンク（開催後または公開準備が整い次第、有効化してURLを追記）
-paper_pdf = "https://shoji-lab.jp/research_paper/MMM2027_Kanada_TrainedLoRASearch"
+paper_pdf = "./MMM2027_Kanada_TrainedLoRASearch.pdf"
 slide_url = ""
 code_url = ""
 +++
