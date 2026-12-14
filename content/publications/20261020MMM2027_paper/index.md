@@ -26,9 +26,9 @@ my_role = "first_author"
 topic = "Training Image Attribution for LoRA"
 
 # 成果物リンク（開催後または公開準備が整い次第、有効化してURLを追記）
-# paper_url = ""
-# slide_url = ""
-# code_url = ""
+paper_pdf = "https://shoji-lab.jp/research_paper/MMM2027_Kanada_TrainedLoRASearch"
+slide_url = ""
+code_url = ""
 +++
 
 <!--
@@ -69,13 +69,7 @@ ICMR 2026に続き、国際会議のFull Paperに主著者として採択され�
 
 ## 成果物
 
-論文PDF、発表資料、実装コードは、MMM 2027の開催後または公開準備が整い次第、このページに追加予定です。
-
-<!--
-- [論文PDF](公開後にURLを追記)
-- [発表資料](公開後にURLを追記)
-- [研究関連の実装コード](公開後にURLを追記)
--->
+- [論文PDF]({{< param paper_pdf >}})
 
 ## 関連リンク
 
