@@ -29,6 +29,7 @@ topic = "Training Image Attribution for LoRA"
 paper_pdf = "./MMM2027_Kanada_TrainedLoRASearch.pdf"
 slide_url = ""
 code_url = ""
+video_url = "https://youtu.be/zSTFJyjpXd4"
 +++
 
 <!--
@@ -59,7 +60,6 @@ code_url = ""
 
 未知の画家を含む評価では、上位20件で見つかった正解LoRAの割合が、生成画像を使う比較手法の約30%から、提案手法では約49%に向上しました。学習データの利用や著作権侵害の有無を調べる際に、詳しく確認する候補を絞り込むための手法です。
 
-ICMR 2026に続き、国際会議のFull Paperに主著者として採択されたことを大変嬉しく思います。
 これまで取り組んできたLoRAの内部重みに基づくモデル検索を、学習データの監査という新たな課題へ発展させた研究です。
 今後も、LoRA Weight Embeddingに基づくモデル検索の応用範囲を広げていきたいと考えています。
 
@@ -70,6 +70,7 @@ ICMR 2026に続き、国際会議のFull Paperに主著者として採択され�
 ## 成果物
 
 - [論文PDF]({{< param paper_pdf >}})
+- [オンライン発表動画（YouTube）]({{< param video_url >}})
 
 ## 関連リンク
 

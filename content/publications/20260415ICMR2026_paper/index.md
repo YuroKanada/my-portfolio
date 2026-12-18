@@ -31,6 +31,7 @@ paper_url = "https://doi.org/10.1145/3805622.3810428"
 slide_url = "https://speakerdeck.com/yurokanada/retrieval-of-lora-models-based-on-layer-wise-weight-embedding-without-metadata"
 poster_pdf = ""
 code_url = "https://github.com/YuroKanada/Retrieval_of_LoRA_Models_based_on_Layer-Wise_Weight_Embedding_without_Metadata"
+video_url = "https://youtu.be/TKU3RT_C68Y"
 +++
 
 <iframe class="speakerdeck-iframe" frameborder="0" src="https://speakerdeck.com/player/e84df584bbaa4ab7b8ba39ba1df5db58" title="Retrieval of LoRA Models based on Layer-Wise Weight Embedding without Metadata" allowfullscreen="true" allow="web-share" style="border: 0px; background: padding-box padding-box rgba(0, 0, 0, 0.1); margin: 0px; padding: 0px; border-radius: 6px; box-shadow: rgba(0, 0, 0, 0.2) 0px 5px 40px; width: 100%; height: auto; aspect-ratio: 560 / 315;" data-ratio="1.7777777777777777"></iframe>
@@ -68,6 +69,7 @@ code_url = "https://github.com/YuroKanada/Retrieval_of_LoRA_Models_based_on_Laye
 - [研究関連の実装コード]({{< param code_url >}})
 - [論文（ACM Digital Library）]({{< param paper_url >}})
 - [発表資料（Speaker Deck）]({{< param slide_url >}})
+- [オンライン発表動画（YouTube）]({{< param video_url >}})
 
 ## 関連リンク
 
